@@ -41,8 +41,7 @@ Sigam as instruções abaixo para a realização das atividades:
 ## Formato dos exercícios
 
 1. As questões se encontram nos arquivos abaixo:
-    - `ex-01-[nome].js`
-    - `ex-02-[nome.js`
+    - `ex-01-funcoes.js`
 
 2. Na sessão "Instruções da atividade" abaixo, vocês encontrarão explicações sobre a forma de responder cada exercício.
 
@@ -93,14 +92,12 @@ let VAR_exemplo_02 = 55 /* Correto */
 4.  Sigam as instruções do que modificar ***e*** não modificar ***a risca***
 5.  Vocês podem testar o código de vocês em qualquer momento
 6.  O tempo para responder as questões se encerra 15 minutos antes do final da aula
-7.  A quantidade total de exercícios é de [xx] questões:  
-        - 10 do arquivo ex-01-[xx].js  
-        - 12 do arquivo ex-02-[xx].js  
-8.  Cada exercício vale um máximo de 5 pontos de um total de 10 para a atividade
+7.  A quantidade total de exercícios é de 12 questões:  
+        - 12 do arquivo ex-01-funcoes.js  
+8.  Cada exercício vale um máximo de 10 pontos de um total de 10 para a atividade
 9.  A quantidade mínima de questões corretas para garantir os 5 pontos 
     para cada exercício é de:  
-        - [xx] questões corretas para o arquivo ex-01-[xx].js  
-        - [xx] questões corretas para o arquivo ex-02-[xx].js  
+        - 9 questões corretas para o arquivo ex-01-funcoes.js  
 10. Pontos excedentes (a mais) em um exercício não contam para os outros
 11. Pontos a mais apenas substituem a pontuação de questões erradas do mesmo exercício
 
